@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [react()],
   base: "/",
   css: {
-    minify: false,
+    minify: "esbuild",
   },
   build: {
     outDir: "dist",
